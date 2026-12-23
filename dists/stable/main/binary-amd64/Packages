@@ -18,6 +18,26 @@ Description: Trilobite OS branding and update source
  Also adds the signed Trilobite OS apt repository and its archive key, and a
  kernel hook that refreshes the GRUB menu and flags a needed restart.
 
+Package: trilobite-branding
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 92
+Depends: base-files
+Filename: pool/main/trilobite-branding_0.2.0_all.deb
+Size: 3972
+MD5sum: 105fe7cf481d1265377d75400b6e09c0
+SHA1: c898cb8a6e9ca88a22cf13838b808ab7e8dad959
+SHA256: 9be586b46cfd7c7348072acf7f35b99cc6962fc7a2ce7219d8ebd66aa7966c02
+SHA512: 71ddfa92a3708e494a1a226837e86ab4e580813596518f36ac2620fbe0897cb214d4715582c5f23b215cc6f765bd82243bee1e17aec7263fc9b6980c57514721
+Description: Trilobite OS branding and update source
+ Makes the system identify itself as Trilobite OS (os-release, lsb-release,
+ issue, boot menu name) and keeps it that way across base-files upgrades.
+ Also adds the signed Trilobite OS apt repository and its archive key, and a
+ kernel hook that refreshes the GRUB menu and flags a needed restart.
+
 Package: trilobite-desktop
 Architecture: all
 Version: 0.1.3
@@ -32,6 +52,27 @@ MD5sum: 04c166da61d228c8f0b5c8edee13b052
 SHA1: 70f193d88db5a976ee2407ee4a160de0685f9012
 SHA256: 909a7e0f33d65192c287ae1b7a970785ae4ce02f7dcc42bbae587314110e3cde
 SHA512: 71be14a2f1100688def857bb5fded80e30ee6309770f296669fa41acba23ad18a4c261b0baab8cfd68b1ce97375a938468bff9739cfa3682dcdfbfb0001ce3d8
+Description: Trilobite OS desktop defaults (XFCE panel, trilobite menu, terminal colors, default apps)
+ System-wide Xfce defaults so every new user, including the live user, gets the
+ Trilobite desktop with no first-run dialogs: one bottom panel with the trilobite
+ menu button, the Trilobite GTK and window theme, the strata wallpaper on every
+ monitor, fossil-toned terminal colors, Falkon/Thunar/Mousepad/Ristretto/Audacious
+ as default applications and a themed LightDM login screen.
+
+Package: trilobite-desktop
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 188
+Depends: trilobite-theme, trilobite-icons, trilobite-tuning, trilobite-store, trilobite-tutorial, xfce4-panel, xfce4-whiskermenu-plugin, xfdesktop4, xfwm4, xfce4-session, xfce4-settings, xfconf, xfce4-terminal, thunar, thunar-volman, gvfs, systemd-timesyncd, xfce4-screensaver, blueman, libspa-0.2-bluetooth, firmware-sof-signed, mousepad, ristretto, audacious, falkon, lightdm, lightdm-gtk-greeter, network-manager-applet, xfce4-pulseaudio-plugin, xfce4-notifyd, x11-xserver-utils, lxpolkit | polkit-1-auth-agent
+Filename: pool/main/trilobite-desktop_0.2.0_all.deb
+Size: 11048
+MD5sum: 548a9104a65100d217ebba9282da683a
+SHA1: e30ed005efa2d3fc3c0e6fbc72992657918ed7c1
+SHA256: 970ef1f0ef4327dddff100461d178b68b65617af641bea8723c5ffb34db519bd
+SHA512: 6412f1f09e0585285a62ea48e49fa4ce638e4c3484c2b3f2c2f28a364651e33466c9bd82ae07b909c43f5a032de4f47f49dba12530f79c16f7b5ce5db5e8aa81
 Description: Trilobite OS desktop defaults (XFCE panel, trilobite menu, terminal colors, default apps)
  System-wide Xfce defaults so every new user, including the live user, gets the
  Trilobite desktop with no first-run dialogs: one bottom panel with the trilobite
@@ -60,6 +101,27 @@ Description: Trilobite OS icons: every app, folder and drive is a fossil
  at 32 px and below. Anything it doesn't cover falls back to Adwaita.
  All artwork is original and generated from code.
 
+Package: trilobite-icons
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 5360
+Depends: hicolor-icon-theme, adwaita-icon-theme, librsvg2-common
+Recommends: adwaita-icon-theme-legacy
+Filename: pool/main/trilobite-icons_0.2.0_all.deb
+Size: 1880100
+MD5sum: dd46811e52dc04e4559b359064160f8f
+SHA1: 56936aafbe7630568c85a52dd8b5b19abab8c806
+SHA256: 5914929b7fa8948ea2123e5a93edc206176241c08ca8e291425a7edfbe817e63
+SHA512: e69675d9db9f9af53786f826db3c840d524f399dcc3a556a36d754f047653e722fb689ad6f3a84b3ed2e71e26d17095dd0e12d85e8b0ce461df3b951cc238e02
+Description: Trilobite OS icons: every app, folder and drive is a fossil
+ The Trilobite icon theme: an ammonite for the web, a sea scorpion claw for
+ the terminal, scallop shells for folders. Hand-simplified versions are used
+ at 32 px and below. Anything it doesn't cover falls back to Adwaita.
+ All artwork is original and generated from code.
+
 Package: trilobite-installer
 Architecture: all
 Version: 0.1.2
@@ -74,6 +136,26 @@ MD5sum: a7d39d74bc3ee746d9b86df9390ef911
 SHA1: f7dc406e26afca3f8593ce5bb26bd8dc9d47fa2e
 SHA256: 9de35fb5fb5c31b76a175199469d1561d7493ed857beac0c56deb2ff3f8fb274
 SHA512: 1b11020972a8e22ea30f3ba017baef2658205589009b97f037bff88862edd7ca6b3dfb63b90f9d045bcaea961b8c68ebf3089568326165d8290c30951462cbe8
+Description: Trilobite OS text installer (live session only)
+ trilobite-install copies the running Trilobite OS live system to a disk
+ (erasing it), creates the user account and installs GRUB for both BIOS
+ and UEFI. It also puts an "Install Trilobite OS" launcher on the live
+ desktop. The installer removes this package from the installed system.
+
+Package: trilobite-installer
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 100
+Depends: whiptail, parted, dosfstools, e2fsprogs, rsync, grub-pc-bin, grub-efi-amd64-bin, grub2-common, efibootmgr, xfce4-terminal, sudo
+Filename: pool/main/trilobite-installer_0.2.0_all.deb
+Size: 14040
+MD5sum: 87d312d3c08fa0ccb990d7c89cff3fd3
+SHA1: 7f9b3e1812f0219e61ca9ea567e4c083b08a9e83
+SHA256: d4350fc7b0f5fe4f09fc9b4dc601850b9144ab532de4c257ab4be64b067ba811
+SHA512: 9a46abc5f103c13d17103cd034d36ee478e88efbc3c8f2bcb278914e1237c0409b0500d02dd6eeaa5e0357e9cc547bc48421c3f5161d6edc76505a624cfc7d32
 Description: Trilobite OS text installer (live session only)
  trilobite-install copies the running Trilobite OS live system to a disk
  (erasing it), creates the user account and installs GRUB for both BIOS
@@ -153,6 +235,26 @@ MD5sum: f2aced9d3f9e9d3296bccc31d43eddc2
 SHA1: d3db268ade9a9a8fdc0dafb614a278ae6d37a448
 SHA256: 7e56ff323fb4c395e53d34d77f4a19768f9bc03fe40f9393ff418f6977ebb652
 SHA512: 2d12d5e915876ed6abacdab8cea85217021b200b11a9fe2954c2d93839e614a796479721f1fca78594f2d603c9698e975899fbabd70fb91d9aebb502658dfbcd
+Description: Trilobite OS tutorial: Cal shows new users around the desktop
+ Runs once per user, the first time the desktop opens. The screen goes
+ see-through dark, a spotlight picks out one thing at a time, and Cal the
+ trilobite explains it in a text box. It can be skipped at any point and
+ started again from the menu under Field Guide.
+
+Package: trilobite-tutorial
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 424
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-common, xfce4-panel, xfce4-whiskermenu-plugin
+Filename: pool/main/trilobite-tutorial_0.2.0_all.deb
+Size: 26964
+MD5sum: 52ef6ab7e427e3d24c7434aa2eba14e3
+SHA1: e71610f0c492ca23e5da1f91c5a70f68cce6f955
+SHA256: 7d9dfcca69f048dff16bfc4e8aca215e45c6d1f148958449180999f7d915f339
+SHA512: 4bf2d9074eb3790f52aab71f947b4bd615fb1becdd2a9258c2dfb4644ff07991befdc342fee9259a5536b62dffc72d72e9c778594ee5c582bde61d803c6487f2
 Description: Trilobite OS tutorial: Cal shows new users around the desktop
  Runs once per user, the first time the desktop opens. The screen goes
  see-through dark, a spotlight picks out one thing at a time, and Cal the
