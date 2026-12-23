@@ -1,0 +1,182 @@
+Package: trilobite-branding
+Architecture: all
+Version: 0.1.2
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 92
+Depends: base-files
+Filename: pool/main/trilobite-branding_0.1.2_all.deb
+Size: 3972
+MD5sum: 0bda703385dfe78479d435f558dd1648
+SHA1: d97f1536b91d85ccf5224689640bf22a01487b41
+SHA256: 88360639200b324dd38d0f06410630b1c8bf0071ade8a81d66d70958483545db
+SHA512: ffe1f952cf4a3729c315137b2d8a4d94bc4e0c9a3ecf62752b40c2ac61f261d6072f063220681bb031bc2b2cecae1d414f637a170eb3f7235436adaabe1cfeae
+Description: Trilobite OS branding and update source
+ Makes the system identify itself as Trilobite OS (os-release, lsb-release,
+ issue, boot menu name) and keeps it that way across base-files upgrades.
+ Also adds the signed Trilobite OS apt repository and its archive key, and a
+ kernel hook that refreshes the GRUB menu and flags a needed restart.
+
+Package: trilobite-desktop
+Architecture: all
+Version: 0.1.3
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 176
+Depends: trilobite-theme, trilobite-icons, trilobite-tuning, trilobite-store, trilobite-tutorial, xfce4-panel, xfce4-whiskermenu-plugin, xfdesktop4, xfwm4, xfce4-session, xfce4-settings, xfconf, xfce4-terminal, thunar, thunar-volman, gvfs, systemd-timesyncd, mousepad, ristretto, audacious, falkon, lightdm, lightdm-gtk-greeter, network-manager-applet, xfce4-pulseaudio-plugin, xfce4-notifyd, x11-xserver-utils, lxpolkit | polkit-1-auth-agent
+Filename: pool/main/trilobite-desktop_0.1.3_all.deb
+Size: 10188
+MD5sum: 04c166da61d228c8f0b5c8edee13b052
+SHA1: 70f193d88db5a976ee2407ee4a160de0685f9012
+SHA256: 909a7e0f33d65192c287ae1b7a970785ae4ce02f7dcc42bbae587314110e3cde
+SHA512: 71be14a2f1100688def857bb5fded80e30ee6309770f296669fa41acba23ad18a4c261b0baab8cfd68b1ce97375a938468bff9739cfa3682dcdfbfb0001ce3d8
+Description: Trilobite OS desktop defaults (XFCE panel, trilobite menu, terminal colors, default apps)
+ System-wide Xfce defaults so every new user, including the live user, gets the
+ Trilobite desktop with no first-run dialogs: one bottom panel with the trilobite
+ menu button, the Trilobite GTK and window theme, the strata wallpaper on every
+ monitor, fossil-toned terminal colors, Falkon/Thunar/Mousepad/Ristretto/Audacious
+ as default applications and a themed LightDM login screen.
+
+Package: trilobite-icons
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 10484
+Depends: hicolor-icon-theme, adwaita-icon-theme, librsvg2-common
+Recommends: adwaita-icon-theme-legacy
+Filename: pool/main/trilobite-icons_0.1.0_all.deb
+Size: 1265480
+MD5sum: 34ebdfbf35e806b3ab1a40d1046ee295
+SHA1: 659553a35f18cf44b3c4785db10ddd97e43c6084
+SHA256: e458cdd98d8caca55f1f8bb95641ab98b2a1467d008da4cf6872deb7b9bb1cc0
+SHA512: 818e3eb6c8333af9f847393e99e78e6f8c492bc017fb518673139c7260ecceff91da5fd13a34d82aecb047d72afbf3ed3cfaffff19f811ffdfbaab91d3102428
+Description: Trilobite OS icons: every app, folder and drive is a fossil
+ The Trilobite icon theme: an ammonite for the web, a sea scorpion claw for
+ the terminal, scallop shells for folders. Hand-simplified versions are used
+ at 32 px and below. Anything it doesn't cover falls back to Adwaita.
+ All artwork is original and generated from code.
+
+Package: trilobite-installer
+Architecture: all
+Version: 0.1.2
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 100
+Depends: whiptail, parted, dosfstools, e2fsprogs, rsync, grub-pc-bin, grub-efi-amd64-bin, grub2-common, efibootmgr, xfce4-terminal, sudo
+Filename: pool/main/trilobite-installer_0.1.2_all.deb
+Size: 13924
+MD5sum: a7d39d74bc3ee746d9b86df9390ef911
+SHA1: f7dc406e26afca3f8593ce5bb26bd8dc9d47fa2e
+SHA256: 9de35fb5fb5c31b76a175199469d1561d7493ed857beac0c56deb2ff3f8fb274
+SHA512: 1b11020972a8e22ea30f3ba017baef2658205589009b97f037bff88862edd7ca6b3dfb63b90f9d045bcaea961b8c68ebf3089568326165d8290c30951462cbe8
+Description: Trilobite OS text installer (live session only)
+ trilobite-install copies the running Trilobite OS live system to a disk
+ (erasing it), creates the user account and installs GRUB for both BIOS
+ and UEFI. It also puts an "Install Trilobite OS" launcher on the live
+ desktop. The installer removes this package from the installed system.
+
+Package: trilobite-store
+Architecture: all
+Version: 0.1.1
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 80
+Depends: yad, polkitd, pkexec, apt, trilobite-updater, trilobite-icons
+Filename: pool/main/trilobite-store_0.1.1_all.deb
+Size: 7316
+MD5sum: 6d57dbced0b001b5582cfb8457e324c7
+SHA1: 21c4d26a97bfd98ee71ec1016a3d8e0a79678de5
+SHA256: 693cdb36cac6e46bd7c1297fa7b5cb712d1bf351c405b732aa743cfef34ce688
+SHA512: 3f7d699048bbe4bc0ff6ec0efbae2b75f22c951296d722cf9097b28086b49ba2f0c0056a929912c78801179c02a93db550955685c0a8f030439c26c3a8245176
+Description: Dig Site, a small, hand-picked app store
+ One window with a few dozen good apps from Debian. Pick one, see how big the
+ download is, and install or remove it with a click. Only apps in the store's
+ own list can be installed through it. Built from shell, yad and polkit.
+
+Package: trilobite-theme
+Architecture: all
+Version: 0.1.1
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 3840
+Depends: librsvg2-common
+Filename: pool/main/trilobite-theme_0.1.1_all.deb
+Size: 2679988
+MD5sum: 1d7dcb15f66c25e52a306e7cf3d3f9bf
+SHA1: 448dcb66a57d2adc062c75c500060bda7e9048d1
+SHA256: e499a9b7f22abd4b8e249bc2eb33cc840e44a423ac0a633022e0fe58d23f749f
+SHA512: 6feab29cbf89ad62969407932f91e292bfb58a651b6d4a1b1ebfc040d606d29e0ff0bcd4caa87a4d7286d55ce7fdf26bca0e19b9f437d5ac5047647b16eadfc6
+Description: Trilobite OS look: fossil GTK and window theme, trilobite icons, wallpapers, boot theme
+ The Trilobite GTK3 theme (Adwaita recoloured to bone, sandstone, slate and
+ nacre) with XFCE panel and Whisker menu styling, the Trilobite xfwm4 window
+ theme, the trilobite-menu and trilobite-logo icons, the Cambrian sea and rock
+ strata wallpapers with a login background, and the Trilobite GRUB theme.
+ All artwork is original and generated from code.
+
+Package: trilobite-tuning
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 40
+Depends: util-linux, kmod, systemd
+Filename: pool/main/trilobite-tuning_0.1.0_all.deb
+Size: 2424
+MD5sum: 0fd1075a01f1ac802a53e02c3322b4c0
+SHA1: db4afcf2ae9538a338b8fe0c73e9e4c673e4e450
+SHA256: c4fcd3f5f4e6147574b0930044aeebaeab4fe41d29972596c8c0ac315a9b1ee3
+SHA512: 0fb26e7d927765061e089ba30179e35b090589f44bd174ae05a1ce941d7196b54bd27fe72a3e50111efd0e9253bc793079ad20a185813ae478be6adda76c4765
+Description: Trilobite OS memory tuning for older computers
+ Sets up compressed swap in RAM (zram) at boot, on the live system and on
+ installed ones, so machines with 1 to 4 GB of memory can keep a browser open.
+ Any swap file on disk stays as a lower-priority overflow.
+
+Package: trilobite-tutorial
+Architecture: all
+Version: 0.1.2
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 424
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-common, xfce4-panel, xfce4-whiskermenu-plugin
+Filename: pool/main/trilobite-tutorial_0.1.2_all.deb
+Size: 26872
+MD5sum: f2aced9d3f9e9d3296bccc31d43eddc2
+SHA1: d3db268ade9a9a8fdc0dafb614a278ae6d37a448
+SHA256: 7e56ff323fb4c395e53d34d77f4a19768f9bc03fe40f9393ff418f6977ebb652
+SHA512: 2d12d5e915876ed6abacdab8cea85217021b200b11a9fe2954c2d93839e614a796479721f1fca78594f2d603c9698e975899fbabd70fb91d9aebb502658dfbcd
+Description: Trilobite OS tutorial: Cal shows new users around the desktop
+ Runs once per user, the first time the desktop opens. The screen goes
+ see-through dark, a spotlight picks out one thing at a time, and Cal the
+ trilobite explains it in a text box. It can be skipped at any point and
+ started again from the menu under Field Guide.
+
+Package: trilobite-updater
+Architecture: all
+Version: 0.1.2
+Priority: optional
+Section: misc
+Maintainer: Trilobite OS <noreply@users.noreply.github.com>
+Installed-Size: 116
+Depends: yad | zenity, polkitd, pkexec, libnotify-bin, apt, util-linux, trilobite-branding
+Filename: pool/main/trilobite-updater_0.1.2_all.deb
+Size: 8832
+MD5sum: 66b09063eb67e9bb28a6e9af746961d1
+SHA1: 17dd48036b75178492e38f53e7d566516b9f96d0
+SHA256: fb860da2ffacc08ea7fbe0fa1d7f4fc033afbe0827f5f366ab16fb3971a4c1b8
+SHA512: d0a7cdd145ec12376d68c5bd46cdcba596bdaef7ba71c11b2bb3d98c66df4c31006f5fa406c30edd0cf14c16d2d1801d356da87dcb1fe2b4171039848113ce29
+Description: Trilobite OS one-click updater
+ "Update Trilobite" checks Debian and Trilobite OS repositories and installs
+ every update with one click: no terminal, and no password for members of the
+ sudo group. A daily timer looks for updates in the background and a desktop
+ notification says when some are ready. Built from shell, yad/zenity and
+ polkit only.
+
